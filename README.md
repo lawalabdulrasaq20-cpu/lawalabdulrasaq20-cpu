@@ -42,7 +42,7 @@ Frontend website promoting cybersecurity awareness.
 ---
 
 ## 📫 Contact Me
-- 📧 Email: lawalabdulrasaq20@gmail.com
+- 📧 Email: lawalabdulrasaq11@gmail.com
 - 🌐 Portfolio: http://abdulrasaq.wuaze.com
 - 🐦 X (Twitter): https://x.com/LawalAbdulrasa
 - 💬 WhatsApp: https://wa.me/7049569694
